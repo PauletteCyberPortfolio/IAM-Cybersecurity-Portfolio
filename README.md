@@ -1,4 +1,3 @@
-
 # IAM & Cybersecurity Portfolio
 
 ## About Me
@@ -24,6 +23,7 @@ My long-term career goal is to become an IAM Architect.
 ## Technical Skills and Technologies
 
 ### Identity and Access Management
+
 - Microsoft Entra ID
 - User Provisioning
 - Role-Based Access Control (RBAC)
@@ -32,6 +32,7 @@ My long-term career goal is to become an IAM Architect.
 - Authentication and Authorization
 
 ### Operating Systems and Networking
+
 - Windows Server
 - Active Directory
 - Kali Linux
@@ -41,6 +42,7 @@ My long-term career goal is to become an IAM Architect.
 - pfSense
 
 ### Cybersecurity
+
 - Incident Response
 - Volatile Data Collection
 - Authentication Log Analysis
@@ -50,6 +52,7 @@ My long-term career goal is to become an IAM Architect.
 - Security Troubleshooting
 
 ### Healthcare and Compliance
+
 - HIPAA Compliance
 - Protected Health Information (PHI)
 - Quality Assurance
@@ -64,7 +67,7 @@ Practiced identity provisioning, administrative role assignment, access verifica
 
 **Skills:** Identity provisioning, administrative roles, access management, and least privilege.
 
-[View Microsoft Entra ID Project](./Lab-01-Microsoft-Entra-ID/)
+[View Microsoft Entra ID Project](./Identity-and-Access-Management/Microsoft-Entra-ID/)
 
 ### Healthcare Role-Based Access Control (RBAC)
 
@@ -72,7 +75,7 @@ Explored the application of role-based access control within a healthcare enviro
 
 **Skills:** RBAC, least privilege, healthcare security, HIPAA, and access control.
 
-[View Healthcare RBAC Project](./Healthcare-RBAC-Project.md)
+[View Healthcare RBAC Project](./Identity-and-Access-Management/Healthcare-RBAC/)
 
 ## Hands-On Cybersecurity Labs
 
@@ -105,14 +108,17 @@ Performed system evidence collection, reviewed Linux authentication logs, examin
 ## Education and Professional Development
 
 ### Trident Technical College
+
 Associate in Applied Science – Cybersecurity
 
 Expected Graduation: December 2027
 
 ### Certification Preparation
+
 - CompTIA Security+ (SY0-701) – In Progress
 
 ### Continuing Technical Development
+
 - Microsoft Entra ID
 - Microsoft Active Directory
 - Windows Server Administration
@@ -127,4 +133,4 @@ All security lab activities are conducted within authorized educational or contr
 
 ## Professional Philosophy
 
-Lead with integrity. Learn with purpose. Protect with intention.
+*Lead with integrity. Learn with purpose. Protect with intention.*
