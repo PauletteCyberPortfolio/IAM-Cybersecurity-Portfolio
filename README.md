@@ -105,6 +105,17 @@ Performed system evidence collection, reviewed Linux authentication logs, examin
 
 [View Linux Incident Response Project](./Security-Labs/Linux-Incident-Response/)
 
+
+### Network Intrusion Detection and Security Alert Analysis
+
+Performed network traffic monitoring, packet capture analysis, and security alert investigation within an authorized virtual lab environment using Wireshark, Nmap, and Security Onion.
+
+**Skills:** Network traffic analysis, intrusion detection, PCAP analysis, security monitoring, alert prioritization, Suricata, and Zeek.
+
+**IAM Connection:** Investigating unauthorized network activity, identifying potential access violations, and supporting the protection of sensitive healthcare information.
+
+[View Network Intrusion Detection Project](./Security-Labs/Network-Intrusion-Detection/)
+
 ## Education and Professional Development
 
 ### Trident Technical College
